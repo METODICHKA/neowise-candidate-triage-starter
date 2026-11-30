@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "strict": true,
+    "types": ["node"],
+    "noEmitOnError": true,
+    "rootDir": ".",
+    "outDir": "dist/server"
+  },
+  "include": ["server.ts", "tests/server.test.ts", "mock-ai.ts"]
+}

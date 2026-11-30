@@ -1,6 +1,6 @@
 import { setTimeout as delay } from "node:timers/promises";
 
-export async function classify(text, { signal } = {}) {
+export async function classify(text: string, { signal }: { signal?: AbortSignal } = {}) {
   const lower = text.toLowerCase();
   if (lower.includes("[timeout]")) await delay(1_200, undefined, { signal });
   if (lower.includes("[error]")) throw new Error("Mock provider unavailable");
