@@ -1,8 +1,8 @@
 import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { TriagePage } from "..";
-import { useTriageFormStore } from "../store/triageFormStore";
+import { TriagePage } from "../src/pages/triage";
+import { useTriageFormStore } from "../src/pages/triage/ui/store/triageFormStore";
 
 const draft = "Спасибо за обращение. Уточним детали заявки.";
 const fetchTriage = vi.fn<typeof fetch>();

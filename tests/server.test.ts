@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
 import { once } from "node:events";
 import { after, test } from "node:test";
-import type { TriageResponse } from "./server.js";
+import type { TriageResponse } from "../server.js";
 
 process.env.PORT = "0";
-const { server } = await import("./server.js");
+const { server } = await import("../server.js");
 if (!server.listening) await once(server, "listening");
 after((_, done) => server.close(done));
 

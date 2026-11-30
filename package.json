@@ -8,7 +8,7 @@
   "scripts": {
     "build": "tsc --noEmit && tsc -p tsconfig.server.json && vite build",
     "start": "npm run build && node dist/server/server.js",
-    "test": "npm run build && node --test dist/server/server.test.js && vitest run"
+    "test": "npm run build && node --test dist/server/tests/server.test.js && vitest run"
   },
   "dependencies": {
     "antd": "6.6.3",
